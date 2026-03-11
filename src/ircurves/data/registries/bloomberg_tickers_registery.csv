@@ -1,0 +1,16 @@
+ticker_prefix,ticker_suffix,description,type,spot_lag_days,tenor,day_count,fixed_leg_day_count,date_roll,calendar
+EUR0,,EURIBOR Index,cash,2,,ACT/360,,modified_following,target2
+EUFR,,EUR FRA vs. EURIBOR 6M,fra,2,6M,ACT/360,,modified_following,target2
+EUSA,,EUR Swap vs. EURIBOR 6M Annual,swap,2,6M,ACT/360,30/360 US,modified_following,target2
+EONIA,,EONIA Index,cash,0,ON,ACT/360,,following,target2
+EUSWE,,EUR OIS Swap vs. EONIA,ois,2,ON,ACT/360,ACT/360,modified_following,target2
+ESTRON,,€STR Index,cash,0,ON,ACT/360,,following,target2
+EESWE,,EUR OIS Swap vs. €STR,ois,2,ON,ACT/360,ACT/360,modified_following,target2
+ER,,EUR Futures vs. EURIBOR 3M,futures,2,3M,ACT/360,,modified_following,target2
+EUSW,V3,EUR Swap vs. EURIBOR 3M Annual,swap,2,3M,ACT/360,30/360 US,modified_following,target2
+SONIO/N,,SONIA Index,cash,0,ON,ACT/365,,following,london
+BPSWS,,GBP OIS Swap vs. SONIA,ois,0,ON,ACT/365,ACT/365,modified_following,london
+FEDL,,Fed Funds Index,cash,0,ON,ACT/360,,following,newyork
+USSO,,USD OIS Swap vs. Fed Funds rate,ois,2,ON,ACT/360,ACT/360,modified_following,newyork
+SOFRRATE,,USD SOFR Index,cash,0,ON,ACT/360,,following,newyork
+USOSFR,,USD OIS Swap vs. SOFR,ois,2,ON,ACT/360,ACT/360,modified_following,newyork

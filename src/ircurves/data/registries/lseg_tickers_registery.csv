@@ -1,0 +1,8 @@
+ticker_prefix,ticker_suffix,description,type,spot_lag_days,tenor,day_count,fixed_leg_day_count,date_roll,calendar
+EURIBOR,D,EURIBOR Index,cash,2,,ACT/360,,modified_following,target2
+EUR,F,EUR FRA vs. EURIBOR,fra,2,,ACT/360,,modified_following,target2
+EURAB6E,,EUR Swap vs. EURIBOR 6M Annual,swap,2,6M,ACT/360,30/360 US,modified_following,target2
+EUROND,,EONIA Index,cash,0,ON,ACT/360,,following,target2
+EURTND,,EONIA Index (T + 1),cash,1,ON,ACT/360,,following,target2
+EUROSTR,,ESTR Index,cash,0,ON,ACT/360,,following,target2
+EUREST,,EUR OIS Swap vs. ESTR,ois,2,ON,ACT/360,ACT/360,modified_following,target2

@@ -1,0 +1,7 @@
+ipykernel
+matplotlib
+numpy==2.4.0
+pandas==2.3.3
+pytest
+scipy==1.16.3
+

@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ircurves"
+version = "0.1.0"
+description = "Algorithms for the construction of interest rate curves in Python"
+readme = "README.md"
+authors = [{name = "Antoine Gustin", email = "antoine.gustin@gmail.com"}]
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["finance", "interest-rate", "curve", "bootstrapping", "interpolation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = [
+    "numpy>=2.4",
+    "pandas>=2.3",
+    "scipy>=1.16",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter>=1.0",
+    "ipykernel>=6.0",
+    "matplotlib>=3.10",
+    "pytest>=9.0",
+]
+docs = [  # TODO: Update docs
+    "sphinx>=4.0",
+    "sphinx-rtd-theme>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/antgustin/ircurves"
+Documentation = "https://github.com/antgustin/ircurves"  # TODO: Update docs
+Repository = "https://github.com/antgustin/ircurves.git"
+"Bug Tracker" = "https://github.com/antgustin/ircurves/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+ircurves = ["data/calendars/*.csv", "data/registries/*.csv"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ircurves*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q --strict-markers"
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
